@@ -1,0 +1,35 @@
+# DocuClassAI requirements
+# Python 3.12+ required
+
+# ───────── Core ML / NLP ─────────
+torch>=2.10.0
+transformers>=5.2.0
+datasets>=2.10.0
+accelerate>=0.20.0
+safetensors>=0.4.0
+
+# ───────── Numerical / data ─────────
+numpy>=1.24.0
+pandas>=2.0.0
+scikit-learn>=1.8.0
+scipy>=1.10.0
+
+# ───────── PDF text extraction ─────────
+pymupdf>=1.23.0
+pdfminer.six>=20221105
+pillow>=10.0.0
+
+# ───────── OCR ─────────
+pytesseract>=0.3.10
+
+# ───────── REST API and Web UI ─────────
+fastapi>=0.100.0
+uvicorn>=0.23.0
+python-multipart>=0.0.6
+
+# ───────── Plotting (figures) ─────────
+matplotlib>=3.7.0
+seaborn>=0.12.0
+
+# ───────── Profiling ─────────
+psutil>=5.9.0
